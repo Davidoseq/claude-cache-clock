@@ -1,0 +1,12 @@
+{
+  "name": "claude-cache-clock",
+  "owner": {
+    "name": "Davidoseq"
+  },
+  "plugins": [
+    {
+      "name": "cache-clock",
+      "source": "./"
+    }
+  ]
+}

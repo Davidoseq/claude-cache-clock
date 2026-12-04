@@ -1,0 +1,45 @@
+{
+  "name": "cache-clock",
+  "version": "0.3.0",
+  "description": "Prompt cache clock above the prompt: minutes left, idle compaction warning, tokens re-processed when cold.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "ttlMinutes": {
+      "type": "number",
+      "title": "Cache TTL (min)",
+      "description": "Prompt cache lifetime. Claude Code uses 60; 5 while in usage overage.",
+      "default": 60
+    },
+    "idleCompactMinutes": {
+      "type": "number",
+      "title": "Idle compaction after (min)",
+      "description": "Idle minutes after which a large context is compacted.",
+      "default": 54
+    },
+    "idleCompactTokens": {
+      "type": "number",
+      "title": "Idle compaction from (tokens)",
+      "description": "Context size from which idle compaction applies.",
+      "default": 200000
+    },
+    "notify": {
+      "type": "boolean",
+      "title": "Notify before the cache lapses",
+      "description": "Raise one system notification when the clock turns to a warning, so it reaches you while you are away.",
+      "default": true
+    },
+    "showHitRatio": {
+      "type": "boolean",
+      "title": "Show hit ratio",
+      "description": "Show the last request's cache hit ratio.",
+      "default": true
+    }
+  },
+  "author": {
+    "name": "David Jerabek",
+    "url": "https://github.com/Davidoseq"
+  },
+  "homepage": "https://github.com/Davidoseq/claude-cache-clock",
+  "repository": "https://github.com/Davidoseq/claude-cache-clock",
+  "license": "MIT"
+}
