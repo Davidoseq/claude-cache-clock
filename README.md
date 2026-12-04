@@ -15,9 +15,10 @@
 
 *The four states, rendered with the mod's own texts.*
 
-```bash
-claude plugin marketplace add Davidoseq/claude-cache-clock
-claude plugin install cache-clock@claude-cache-clock
+**Install:** ask Claude Code to do it for you:
+
+```text
+Install the cache-clock mod from https://github.com/Davidoseq/claude-cache-clock
 ```
 
 ## Why
@@ -53,16 +54,15 @@ The bar appears after the first response, also after `--resume`.
 
 ## Install
 
-Requires a Claude Code version with mods. It works in the terminal and in the Code tab of Claude Desktop.
+Paste this into Claude Code, in the terminal or in the Code tab of Claude Desktop:
 
-```bash
-claude plugin marketplace add Davidoseq/claude-cache-clock
-claude plugin install cache-clock@claude-cache-clock
+```text
+Install the cache-clock mod from https://github.com/Davidoseq/claude-cache-clock
 ```
 
-Restart Claude Code or Claude Desktop. The bar shows up above the prompt box after the first response.
+Claude reads this repository, adds it as a plugin marketplace and installs the mod. Restart Claude Code or Claude Desktop afterwards. The bar shows up above the prompt box after the first response.
 
-Change the settings in `/plugin` → cache-clock. Uninstall with `claude plugin uninstall cache-clock@claude-cache-clock`.
+Requires a Claude Code version with mods. Change the settings in `/plugin` → cache-clock.
 
 ## Settings
 
