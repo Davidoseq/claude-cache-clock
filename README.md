@@ -1,10 +1,24 @@
 # cache-clock
 
-A Claude Code mod that puts a prompt cache clock above the prompt box. It shows how long the cache of your main conversation stays warm and how big the context is. It also warns you before the cache lapses or a large idle context gets compacted, and shows what the next message costs once the cache is cold.
+**Know when your Claude Code cache goes cold before it costs you.**
+
+**The problem:** step away from a big session for an hour and the prompt cache expires without warning. Your next message re-processes the whole context: about $4.91 for one message on a 614K-token Opus 5.5 session. With a warm cache, the same message costs about $0.12.
+
+**What you get:**
+- ⏱️ minutes left until the cache goes cold, ticking live above the prompt box
+- 📦 context size and cache hit ratio
+- ⚠️ a warning, plus one system notification, before the cache expires or idle compaction kicks in
+- 💸 what the next message costs once the cache is cold
+- 🖥️ works in the terminal and in the Code tab of Claude Desktop
 
 ![The four states of the cache-clock bar](docs/states.png)
 
-*Illustration of the four states, rendered with the mod's own texts. The bar itself sits above the prompt box in the Claude Code terminal and in the Code tab of Claude Desktop.*
+*The four states, rendered with the mod's own texts.*
+
+```bash
+claude plugin marketplace add Davidoseq/claude-cache-clock
+claude plugin install cache-clock@claude-cache-clock
+```
 
 ## Why
 
